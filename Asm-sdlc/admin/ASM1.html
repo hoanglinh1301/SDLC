@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KFC Menu</title>
+    <link rel="stylesheet" href="css_of_html.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <div class="Header" id="header">
+        <!-- Logo -->
+        <a href="../login/Login.html" class="icon-link"><i class="fas fa-user"></i></a>
+        <a href="cart.html" class="icon-link"><i class="fas fa-shopping-cart"></i><span class="badge">3</span></a>
+    </div>
+    </div>
+
+    <!-- Flash Sales Section -->
+    <div class="flash-sales">
+        <div class="flash-sales-header">
+            <h2>Today's <span>Flash Sales</span></h2>
+            <a href="#" class="view-all">View All Products<i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Slideshow Container -->
+        <div class="slideshow-container">
+            <!-- Slide 1 -->
+            <div class="slide fade">
+                <div class="slideshow-product">
+                    <div class="discount-badge">-20%</div>
+                    <div class="slideshow-content">
+                        <div class="slideshow-text">
+                            <h3 class="slideshow-title">Phở Bò Đặc Biệt</h3>
+                            <p class="slideshow-description">Phở bò truyền thống với thịt bò tươi ngon, nước dùng đậm
+                                đà.</p>
+                            <div class="price-container">
+                                <p class="slideshow-price">80,000₫</p>
+                                <p class="original-price">100,000₫</p>
+                            </div>
+                            <button class="slideshow-add-to-cart">Add to Cart</button>
+                        </div>
+                        <img src="img/Phở Bò Đặc Biệt.jpg" alt="Phở Bò Đặc Biệt" class="slideshow-image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide fade">
+                <div class="slideshow-product">
+                    <div class="discount-badge">-15%</div>
+                    <div class="slideshow-content">
+                        <div class="slideshow-text">
+                            <h3 class="slideshow-title">Bún Chả Hà Nội</h3>
+                            <p class="slideshow-description">Bún chả thơm ngon với thịt nướng than hoa, nước mắm chua
+                                ngọt.</p>
+                            <div class="price-container">
+                                <p class="slideshow-price">60,000₫</p>
+                                <p class="original-price">75,000₫</p>
+                            </div>
+                            <button class="slideshow-add-to-cart">Add to Cart</button>
+                        </div>
+                        <img src="../img/Bún Chả Hà Nội.jpeg" alt="Bún Chả Hà Nội" class="slideshow-image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide fade">
+                <div class="slideshow-product">
+                    <div class="discount-badge">-25%</div>
+                    <div class="slideshow-content">
+                        <div class="slideshow-text">
+                            <h3 class="slideshow-title">Bánh Mì Thịt Nướng</h3>
+                            <p class="slideshow-description">Bánh mì giòn tan với thịt nướng, pate, rau sống tươi mát.
+                            </p>
+                            <div class="price-container">
+                                <p class="slideshow-price">25,000₫</p>
+                                <p class="original-price">35,000₫</p>
+                            </div>
+                            <button class="slideshow-add-to-cart">Add to Cart</button>
+                        </div>
+                        <img src="../img/Banh-Mi-Thit-Nuong.jpg" alt="Bánh Mì Thịt Nướng" class="slideshow-image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation arrows -->
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+
+        <!-- Dots indicators -->
+        <div class="dots-container">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </div>
+
+    <!-- Regular Products Section -->
+    <div class="Content">
+        <h1>Browse By Category</h1>
+        <div class="category-container">
+            <!-- Món Khai Vị -->
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <h3 class="category-title">Burgers</h3>
+            </div>
+
+            <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="youtube"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2023 Food Store. All rights reserved.</p>
+    </div>
+    </div>
+    <script src="jsofhome.js"></script>
+</body>
+
+</html>
